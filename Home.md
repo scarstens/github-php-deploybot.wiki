@@ -75,7 +75,7 @@ return [
 		'wp_rest_cache',
 	],
 	'emailwhendone' => [
-		'techteam@timespringboard.com',
+		'test@test.com',
 	],
 	'cmds'          => $cli_cmds,
 ];
@@ -161,7 +161,7 @@ return [
                 'wp_105_sfposts',
 	],
 	'emailwhendone' => [
-		'techteam@fansided.com',
+		'test@test.com',
 	]
 ];
 ```
